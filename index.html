@@ -3,27 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Live Transformation Church</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Lives Transformation Church</title>
+  <link rel="icon" href="ltci_logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0b5d2a;--d:#073d1c;--y:#ffd21f;--s:#f3f8ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Lato,Arial,sans-serif;line-height:1.6;color:#1d2b20}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:0 0 .4em;color:var(--g)}
+h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:2.4rem}h3{font-size:1.5rem}
+a{color:var(--g)}.container{width:min(1100px,92%);margin:auto}
+.topbar{background:var(--y);text-align:center;padding:6px;font-weight:700}
+.navbar{background:var(--d);position:sticky;top:0;z-index:5}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand img{width:60px;height:60px;border-radius:50%;background:#fff}.brand small{display:block;color:var(--y)}
+nav{display:flex;gap:20px;align-items:center}nav a{color:#fff;text-decoration:none}
+.menu-toggle{display:none;background:var(--y);border:0;border-radius:6px;padding:8px 14px}
+.hero{background:var(--g);color:#fff;padding:70px 0}
+.hero h1,.hero em{color:#fff;font-style:normal}
+.hero-grid,.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:none}
+.btn,.btn-nav{display:inline-block;padding:11px 22px;border-radius:30px;text-decoration:none;font-weight:700}
+.btn-primary,nav a.btn-nav{background:var(--y);color:var(--d)}.btn-outline{border:2px solid var(--y);color:#fff;margin-left:8px}
+.hero-card{background:#fff;color:#1d2b20;border-top:8px solid var(--y);border-radius:12px;padding:28px}
+.mini-schedule{list-style:none;padding:0}.mini-schedule li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #dde8d6}
+.section{padding:70px 0}.bg-soft{background:var(--s)}.section-head{text-align:center;margin-bottom:36px}
+.about-image img{width:100%;height:520px;object-fit:cover;object-position:top;border-radius:12px;border:6px solid var(--y)}
+.leader-names{display:flex;gap:36px;flex-wrap:wrap}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #dde8d6;border-bottom:5px solid var(--y);border-radius:10px;padding:24px}
+.time{font-weight:700;color:var(--g)}.badge{background:var(--y);border-radius:20px;padding:2px 12px;font-size:.85rem;font-weight:700}
+.footer{background:var(--d);color:#fff;text-align:center;padding:36px 0;border-top:6px solid var(--y)}
+@media(max-width:760px){.hero-grid,.about-grid{grid-template-columns:1fr}.menu-toggle{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}.btn-outline{margin:10px 0 0}}
+</style>
 </head>
 <body>
 
   <!-- Top Info Bar -->
   <div class="topbar">
     <div class="container topbar-inner">
-      <span>Welcome to Live Transformation Church · Karibu Sana!</span>
-      <span><a href="#contact">Phone / WhatsApp Placeholder</a> · <a href="mailto:info@livetransformation.org">info@livetransformation.org</a></span>
-    </div>
+      <span>Welcome to Lives Transformation Church · Karibu Sana!</span>
+          </div>
   </div>
 
   <!-- Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#home" class="brand">
-        <span class="brand-mark">LTC</span>
+        <img src="ltci_logo.jpg" alt="Church logo">
         <div>
-          <strong>Live Transformation</strong>
-          <small>CHURCH</small>
+          <strong>Lives Transformation</strong>
+          <small>CHURCH INTERNATIONAL</small>
         </div>
       </a>
       <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
@@ -32,7 +63,7 @@
         <a href="#about">About Us</a>
         <a href="#services">Services</a>
         <a href="#ministries">Ministries</a>
-        <a href="#give">Give</a>
+        
         <a href="#contact" class="btn-nav">Plan Your Visit</a>
       </nav>
     </div>
@@ -43,7 +74,7 @@
     <div class="container hero-grid">
       <div>
         <span class="eyebrow">You Belong Here</span>
-        <h1>Welcome to <em>Live Transformation</em> Church</h1>
+        <h1>Welcome to <em>Lives Transformation</em> Church International</h1>
         <p>Come as you are, encounter God’s presence, and grow with us in love and the Word under the leadership of <strong>Bishop Jeremiah Mutunga</strong> and <strong>Rev. Salome Mutunga</strong>.</p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">Plan Your Visit</a>
@@ -73,7 +104,7 @@
       <div>
         <span class="eyebrow">Our Leaders</span>
         <h2>A word of welcome</h2>
-        <p>Karibu sana! Whether you are visiting for the first time or looking for a church home, we are so glad you are here. At Live Transformation Church, we gather to worship, hear God’s Word, and pray for one another.</p>
+        <p>Karibu sana! Whether you are visiting for the first time or looking for a church home, we are so glad you are here. At Lives Transformation Church, we gather to worship, hear God’s Word, and pray for one another.</p>
         <p><em>Njoo kama ulivyo, ukutane na Mungu na ukue pamoja nasi chini ya uongozi wa Askofu Jeremiah Mutunga na Mchungaji Salome Mutunga.</em></p>
         <div class="leader-names">
           <div>
@@ -168,47 +199,12 @@
     </div>
   </section>
 
-  <!-- Give Section -->
-  <section id="give" class="section bg-soft">
-    <div class="container give-box">
-      <span class="eyebrow">Support the Work</span>
-      <h2>Give</h2>
-      <p>Thank you for supporting the ministry of Live Transformation Church.</p>
-      <div class="give-grid">
-        <div class="give-item">
-          <h3>M-Pesa Paybill</h3>
-          <p>Paybill: <strong id="paybill">000000</strong> <button class="copy-btn" onclick="copyText('000000', this)">Copy</button></p>
-          <p>Account: <strong id="account">TITHE / OFFERING</strong> <button class="copy-btn" onclick="copyText('TITHE', this)">Copy</button></p>
-        </div>
-        <div class="give-item">
-          <h3>Till Number</h3>
-          <p>Buy Goods: <strong id="till">000000</strong> <button class="copy-btn" onclick="copyText('000000', this)">Copy</button></p>
-          <small>Replace with the church's official M-Pesa details.</small>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Visitor / Prayer Form -->
-  <section id="contact" class="section">
-    <div class="container contact-grid">
-      <div>
-        <span class="eyebrow">Plan Your Visit</span>
-        <h2>I’m New / Need Prayer?</h2>
-        <p>We would love to meet you, welcome you, and pray with you. Fill out the form and our church leaders will reach out.</p>
-        <p class="contact-detail"><strong>Location:</strong> Add church location / landmark here</p>
-        <p class="contact-detail"><strong>Phone:</strong> Add church phone number here</p>
-      </div>
-      <form class="form-card" onsubmit="submitForm(event)">
-        <label>Full Name</label>
-        <input type="text" id="vName" placeholder="Your name" required />
-        <label>Phone Number</label>
-        <input type="tel" id="vPhone" placeholder="e.g. 07XX XXX XXX" required />
-        <label>Message or Prayer Request</label>
-        <textarea id="vMsg" rows="4" placeholder="How can we welcome or pray for you?"></textarea>
-        <button type="submit" class="btn btn-primary full">Send Message</button>
-        <p id="formStatus" class="form-status"></p>
-      </form>
+  <section id="contact" class="section bg-soft">
+    <div class="container section-head">
+      <h2>Plan your visit</h2>
+      <p><strong>Find us:</strong> Lives Transformation Church International, Mlolongo, Machakos County, near Assisi Nursing Home.</p>
+      <p><a class="btn btn-primary" href="https://www.bing.com/maps?q=Lives+Transformation+Church+International+Mlolongo">Get directions</a></p>
+      <p>Join us this Sunday. Come as you are, and tell any of our leaders that you are new or need prayer.</p>
     </div>
   </section>
 
@@ -216,13 +212,13 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <strong>Live Transformation Church</strong>
+        <strong>Lives Transformation Church</strong>
         <p>Bishop Jeremiah Mutunga & Rev. Salome Mutunga</p>
       </div>
-      <p>© 2026 Live Transformation Church. All rights reserved.</p>
+      <p>© 2026 Lives Transformation Church. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script>function toggleMenu(){document.getElementById("navLinks").classList.toggle("open")}</script>
 </body>
 </html>
